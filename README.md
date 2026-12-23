@@ -4,6 +4,8 @@
 
 FirstPick helps students and first-time open-source contributors search public GitHub issues, narrow them by label and assignment, and save a shortlist to review before contacting maintainers.
 
+[Open FirstPick on GitHub Pages](https://mandy172.github.io/FirstPick/)
+
 ![FirstPick desktop view. Searching for specificity with the bug label returns issue 926 beneath the purple pixel-art mountains.](docs/phase-2/desktop.png)
 
 [Mobile view](docs/phase-2/mobile.png) · [Issue preview](docs/phase-2/issue-preview.png) · [Test results](docs/phase-2/README.md)
