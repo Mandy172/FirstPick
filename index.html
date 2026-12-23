@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FirstPick · GitHub issue finder</title>
+<meta name="description" content="Discover beginner-friendly issues in public GitHub repositories. Filter by assignment, difficulty and SWoC labels, then save a shortlist.">
+<link rel="icon" href="assets/flag.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/sample.js"></script>
+<script defer src="assets/landscape.js"></script>
+<script defer src="assets/bookmarks.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+<a id="brand" href="./"><img src="assets/flag.svg" width="37" height="37" alt="">FirstPick</a>
+<div class="tabs">
+<button id="explore" aria-pressed="true"><i data-icon="compass"></i>Explore</button>
+<button id="saved" aria-pressed="false"><i data-icon="bookmark"></i>Saved <span id="total">0</span></button>
+</div>
+<div class="actions"><button id="help" aria-label="How it works"><i data-icon="help"></i><span>How it works</span></button><button id="theme" aria-label="Toggle dark mode"></button></div>
+</nav></header>
+<main class="wrap">
+<section class="hero" aria-label="Find issues">
+<canvas aria-hidden="true" id="land"></canvas>
+<div class="intro">
+<h1>Find your <em>first issue.</em></h1>
+<p>Explore open GitHub issues that match your skill level.</p>
+<form id="lookup">
+<i data-icon="github"></i><input id="repo" aria-label="Public GitHub repository URL or owner/repo" placeholder="Paste a GitHub URL or owner/repo" value="praveenscience/One-File-Tools" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+<button class="primary" id="submit"><i data-icon="search"></i>Find issues</button>
+</form>
+<div id="recent" hidden>
+<select id="recentRepo" aria-label="Recently searched repositories"></select>
+</div>
+</div></section>
+<div id="message" role="status" hidden></div>
+<div id="loading" role="status" hidden></div>
+<div class="dashboard">
+<aside>
+<div class="asideTitle"><h2><i data-icon="filter"></i>Filters</h2><button id="reset">Reset</button></div>
+<div class="panel" id="controls">
+<h3>Difficulty</h3>
+<div id="difficulty"></div>
+<hr>
+<h3>Assignment</h3>
+<label><input type="checkbox" id="available" role="switch">Unassigned only</label>
+<hr>
+<h3>Labels</h3>
+<label><input type="checkbox" id="swoc" role="switch">SWoC27</label>
+<label><input type="checkbox" id="starter" role="switch">Good first issue</label>
+</div>
+</aside>
+<section class="results" aria-label="Issue results">
+<div class="resultsTop"><h2 id="resultTitle">Open issues</h2><span id="resultCount" aria-live="polite"></span>
+<div class="sort"><i data-icon="sort"></i><select id="order" aria-label="Sort issues"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="popular">Most discussed</option><option value="quiet">Fewest comments</option></select><i data-icon="chevron"></i></div></div>
+<div id="source"></div>
+<div class="discovery">
+<div class="query">
+<i data-icon="search"></i>
+<input type="search" id="query" aria-label="Search loaded issues" aria-describedby="scope" placeholder="Keyword or issue number" autocomplete="off">
+</div>
+<details id="repoLabels">
+<summary>Labels <span id="selectedLabels"></span><i data-icon="chevron"></i></summary>
+<div class="labelOptions">
+<p>Select labels to match all of them.</p>
+<div id="labelList" role="group" aria-label="Labels on loaded issues"></div>
+<button id="clearLabels" type="button">Clear selected labels</button>
+</div>
+</details>
+</div>
+<p id="scope"></p>
+<div id="cards"></div>
+<button class="outline" id="more" hidden>Load more issues</button>
+</section>
+</div>
+<footer>
+<a href="FirstPick.zip" download>Download source</a>
+<span>Built by <a href="https://github.com/Mandy172" target="_blank" rel="noopener">Mandy172</a> for SWoC27</span>
+</footer>
+</main>
+<dialog id="detail" aria-labelledby="detailTitle"><button id="close" aria-label="Close"><i data-icon="close"></i></button><div id="info"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

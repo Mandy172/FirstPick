@@ -1,0 +1,29 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating system and editor files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Optional development and test tooling
+node_modules/
+__pycache__/
+.venv/
+.pytest_cache/
+coverage/
+test-results/
+playwright-report/
+*.log
+
+# Local copies and archives. Keep the site's source download.
+*.zip
+!/FirstPick.zip
+/docs/swoc-submission.md

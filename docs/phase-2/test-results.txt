@@ -1,0 +1,96 @@
+BROWSER 159.0.8154.113
+PASS dated sample and zero startup GitHub calls
+PASS difficulty levels and assignment-aware empty recovery
+PASS combined hard, SWoC and unassigned filters, plus starter switch
+PASS four sort orders
+ACCESS preview []
+PASS keyboard preview, GitHub destination, Escape and focus return
+ACCESS dark []
+PASS theme repaint and persisted bookmarks and theme after reload
+LAYOUT 1440 {
+  width: 1440,
+  scroll: 1440,
+  help: 'flex',
+  helpSize: 36,
+  cardTop: 552.75
+}
+LAYOUT 1024 {
+  width: 1024,
+  scroll: 1024,
+  help: 'flex',
+  helpSize: 36,
+  cardTop: 542.828125
+}
+LAYOUT 768 {
+  width: 768,
+  scroll: 768,
+  help: 'flex',
+  helpSize: 36,
+  cardTop: 587.6875
+}
+LAYOUT 760 {
+  width: 760,
+  scroll: 760,
+  help: 'flex',
+  helpSize: 36,
+  cardTop: 681.1875
+}
+LAYOUT 390 {
+  width: 390,
+  scroll: 390,
+  help: 'flex',
+  helpSize: 36,
+  cardTop: 685.640625
+}
+LAYOUT 375 {
+  width: 375,
+  scroll: 375,
+  help: 'flex',
+  helpSize: 36,
+  cardTop: 669.296875
+}
+LAYOUT 320 {
+  width: 320,
+  scroll: 320,
+  help: 'flex',
+  helpSize: 36,
+  cardTop: 695.78125
+}
+ACCESS 320px light []
+ACCESS desktop light []
+PASS desktop and mobile layout, filter reachability, help visibility
+PASS invalid paths make zero requests
+LIVE onefile { entries: 14, issues: 11, assigned: 5 }
+PASS live onefile
+LIVE pagination { entries: 100, issues: 95, assigned: 0 }
+LIVE page2 100 combined 136
+PASS live pagination
+LIVE empty { entries: 24, issues: 0, assigned: 0 }
+PASS live empty
+PASS live missing
+PASS restore offline snapshot from help
+ACCESS mobile draft []
+PASS query and multiple labels make zero requests
+PASS recent repositories persist and prefill without requests
+ERROR 403 GitHub restricted this request. Try again later. Showing the One File Tools sample.
+PASS controlled GitHub failure 403
+ERROR 429 GitHub rate limit reached. Try again in a few minutes. Showing the One File Tools sample.
+PASS controlled GitHub failure 429
+ERROR 410 Issues are disabled for this repository. Showing the One File Tools sample.
+PASS controlled GitHub failure 410
+ERROR 500 GitHub returned 500. Try again later. Showing the One File Tools sample.
+PASS controlled GitHub failure 500
+ERROR 0 Couldn’t reach GitHub. Check your connection. Showing the One File Tools sample.
+PASS controlled GitHub failure 0
+PASS controlled empty API response
+PASS controlled starter label positive match and case folding
+PASS no uncaught exceptions on normal paths
+PASS legacy and corrupted records, two-tab saves and keyboard removal
+PASS loading feedback, duplicate request suppression, timeout and cancellation
+TIMING GitHub rate limit reached. Try again in about 5 minutes. Showing the One File Tools sample.
+PASS rate limit timing and no extra request {"x-ratelimit-remaining":"0","x-ratelimit-reset":"1798046344"}
+TIMING GitHub rate limit reached. Try again in about 1 minute. Showing the One File Tools sample.
+PASS rate limit timing and no extra request {"retry-after":"60"}
+TIMING GitHub rate limit reached. Try again in about 2 minutes. Showing the One File Tools sample.
+PASS rate limit timing and no extra request {"retry-after":"Wed, 23 Dec 2026 17:17:03 GMT"}
+PASS no uncaught exceptions after edge cases
