@@ -58,7 +58,7 @@ The Phase 2 browser suite passed **29 checks**. It confirmed that two tabs could
 
 - Live lookup supports public repositories. GitHub can limit unauthenticated requests.
 - Search, sort and label filters cover the pages you have loaded. The sample and saved issues use available description excerpts.
-- Difficulty comes from repository labels. A missing assignee leaves availability unknown. Check the GitHub discussion and contribution guidelines before starting.
+- Difficulty comes from repository labels named exactly Easy, Medium or Hard, or their SWoC names. Other styles, such as `difficulty: easy`, are not recognised yet. A missing assignee leaves availability unknown. Check the GitHub discussion and contribution guidelines before starting.
 - Saved issues are snapshots stored in this browser. Their status can change on GitHub.
 
 Future work could add an opt-in check for recent comments on one issue and a portable export for saved shortlists. Any comment-based hint would need to show its source and flag the uncertainty.
