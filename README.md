@@ -63,12 +63,12 @@ The Phase 2 browser suite passed **29 checks**. It confirmed that two tabs could
 
 Future work could add an opt-in check for recent comments on one issue and a portable export for saved shortlists. Any comment-based hint would need to show its source and flag the uncertainty.
 
-## How Codex helped
-
-I used Codex to audit the original HTML, CSS and JavaScript, reproduce a bookmark overwrite across two tabs and test with live One File Tools issues. We used the audit to decide what to build next. Codex helped implement local issue search, repair bookmark persistence, improve keyboard and mobile access, and verify the GitHub Pages folder layout.
-
 ## Author
 
 **Manas** · First-year B.Tech CSE (AI) student · SWoC Season 7 contributor. [GitHub profile](https://github.com/Mandy172)
 
 [GitHub Pages setup](docs/DEPLOYMENT.md)
+
+## License
+
+[MIT](LICENSE)

@@ -65,7 +65,7 @@ A small recent-repository list is a reasonable follow-up if students repeatedly 
 
 ## Challenge evidence and later handoff
 
-Capture a genuine Codex screenshot while reviewing the two-tab reproduction or the live issue-versus-pull-request counts in this audit. After the first improvement, capture its real browser test with the change visible. The PNGs linked above demonstrate the interface. The challenge separately asks for a screenshot showing the use of Codex. [Official challenge instructions](https://socialwinterofcode.substack.com/p/your-swoc-onboarding-task-build-something)
+Capture a genuine screenshot while reviewing the two-tab reproduction or the live issue-versus-pull-request counts in this audit. After the first improvement, capture its real browser test with the change visible. The PNGs linked above demonstrate the interface. [Official challenge instructions](https://socialwinterofcode.substack.com/p/your-swoc-onboarding-task-build-something)
 
 **Submission draft for the tested version**
 
