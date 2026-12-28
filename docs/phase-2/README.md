@@ -47,4 +47,4 @@ FirstPick itself has zero package dependencies. For the optional automated check
 FIRSTPICK_BROWSER="/path/to/Chromium" node docs/phase-2/verify.cjs
 ```
 
-The default URL is `http://127.0.0.1:8000/`. Set `FIRSTPICK_URL` for a different port. The browser starts with a fresh profile. Live checks use read-only, unauthenticated GitHub requests. The script writes its screenshots alongside the test file. For the SWoC submission, capture your Codex session while rerunning the two-tab test or reviewing the result of the #926 search.
+The default URL is `http://127.0.0.1:8000/`. Set `FIRSTPICK_URL` for a different port. The browser starts with a fresh profile. Live checks use read-only, unauthenticated GitHub requests. The script writes its screenshots alongside the test file.

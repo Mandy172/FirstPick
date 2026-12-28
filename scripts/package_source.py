@@ -11,6 +11,7 @@ DOWNLOAD_LINK = b'<a href="FirstPick.zip" download>Download source</a>'
 SOURCE_FILES = (
     ".gitignore",
     ".nojekyll",
+    "LICENSE",
     "README.md",
     "index.html",
     "assets/app.js",
