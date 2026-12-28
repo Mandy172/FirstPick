@@ -20,6 +20,8 @@ SOURCE_FILES = (
     "assets/sample.js",
     "assets/style.css",
     "docs/DEPLOYMENT.md",
+    "docs/profile/firstpick-light.png",
+    "docs/profile/firstpick-dark.png",
     "docs/audit/README.md",
     "docs/audit/desktop.png",
     "docs/audit/mobile.png",
